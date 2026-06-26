@@ -1,0 +1,31 @@
+<main class="main">
+  <div class="content">
+    <div>
+      <h1>Hello, {{ title() }}</h1>
+      <p>Add users with the reactive form below.</p>
+
+      <div class="toolbar">
+        <app-user-form
+          (userAdded)="addUser($event)">
+        </app-user-form>
+
+        <div class="view-buttons">
+          <button (click)="setView('list')">
+            List View
+          </button>
+
+          <button (click)="setView('cards')">
+            Cards View
+          </button>
+        </div>
+
+        <app-user-list
+          [users]="users()"
+          [view]="view()">
+        </app-user-list>
+      </div>
+    </div>
+  </div>
+</main>
+
+<router-outlet></router-outlet>
