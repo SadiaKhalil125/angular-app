@@ -15,6 +15,13 @@
   margin: 0 auto;
 }
 
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
 h1 {
   font-size: 2.2rem;
   font-weight: 700;
@@ -22,46 +29,24 @@ h1 {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  margin: 0 0 0.5rem 0;
+  margin: 0;
 }
 
-p {
-  color: #6b7280;
-  font-size: 1rem;
-  margin: 0.5rem 0 1.5rem 0;
-}
-
-.toolbar {
-  margin-top: 2rem;
-}
-
-.view-buttons {
+.nav-links {
   display: flex;
-  gap: 0.75rem;
-  margin: 1.5rem 0;
+  gap: 1rem;
 }
 
-button {
-  padding: 0.75rem 1.5rem;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  background: white;
+.nav-links a {
+  text-decoration: none;
   color: #6b21a8;
-  font-size: 0.95rem;
   font-weight: 700;
-  border: 2px solid #e0d5ff;
-  transition: all 0.3s ease;
 }
 
-button:hover {
-  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
-  color: white;
-  border-color: #8b5cf6;
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+.nav-links a.active {
+  color: #ec4899;
 }
 
-button:active {
-  transform: translateY(0);
+.page-container {
+  margin-top: 1rem;
 }

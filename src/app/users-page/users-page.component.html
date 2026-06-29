@@ -1,0 +1,11 @@
+<section class="page-card">
+  <h2>Users</h2>
+  <p>These users were loaded using a resolver.</p>
+
+  <div class="user-list">
+    <a *ngFor="let user of users" class="user-item" [routerLink]="['/users', user.id]">
+      <strong>{{ user.name }}</strong>
+      <span>{{ user.email }}</span>
+    </a>
+  </div>
+</section>
